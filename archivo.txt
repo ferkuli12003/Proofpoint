@@ -1,4 +1,0 @@
-¡Hola, mundo! El mundo de la programación es fascinante.
-Aprender a programar en Python, día a día, abre un mundo nuevo.
-¿Es difícil Python? Al principio sí, pero con práctica, la programación es muy lógica.
-Lógica, código, y más código. ¡Qué gran día para escribir código en Python!
